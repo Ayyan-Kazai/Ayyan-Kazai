@@ -3,7 +3,7 @@
 -  I build high-performance web and mobile applications with modern technologies.
 Passionate about scalable systems, clean architecture, and great user experience.
 - 📫 How to reach me 
-  ayyankazia.dev
+ www.ayyankazia.dev
   https://www.linkedin.com/in/ayyan-kazia-b8b03125b/ on linkdin
   
 
